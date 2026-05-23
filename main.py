@@ -9,6 +9,6 @@ while(1):
         case 1:
             print("hi")
         case 2:
-            print("bye")
+            print("b1ye")
         case 3:
             sys.exit()       
